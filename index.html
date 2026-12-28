@@ -3,42 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#FFF6E6">
+<meta name="theme-color" content="#EFF8F1">
 <title>Chính sách quyền riêng tư · Sanyu</title>
 <link rel="icon" href="icon.png">
 <style>
-  @font-face { font-family: Quicksand; src: url(quicksand.woff2) format("woff2"); font-weight: 400; font-display: swap; }
-  @font-face { font-family: Quicksand; src: url(quicksand-bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
-  :root { --ink: #1E1B2E; --paper: #FFF6E6; --card: #FFFDF7; --soft: #6B6478; --yellow: #FFD23F; --sky: #1B6A8C; color-scheme: light; }
+  @font-face { font-family: "Be Vietnam Pro"; src: url(be-vietnam-pro.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+  @font-face { font-family: "Be Vietnam Pro"; src: url(be-vietnam-pro-bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+  @font-face { font-family: "Be Vietnam Pro"; src: url(be-vietnam-pro-extrabold.woff2) format("woff2"); font-weight: 800; font-display: swap; }
+  /* Bảng màu "Vườn sớm": Neo.kt */
+  :root { --ink: #17362C; --paper: #EFF8F1; --card: #FFFFFF; --soft: #4B665B; --primary: #14785A; --tint: #D3EFDF; color-scheme: light; }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-  body { margin: 0; color: var(--ink); font: 17px/1.65 Quicksand, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    background: var(--paper) radial-gradient(#F0E3CB 1.5px, transparent 1.6px) 0 0 / 22px 22px; overflow-wrap: break-word; }
-  main { max-width: 720px; margin: 0 auto; padding: 20px 20px 56px; }
-  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
-  .brand { font-size: 30px; font-weight: 700; line-height: 1.2; }
-  .langs { display: flex; gap: 10px; }
-  .langs a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 16px; border: 2.5px solid var(--ink); border-radius: 22px;
-    background: var(--card); box-shadow: 2px 4px 0 var(--ink); color: var(--ink); font-weight: 700; font-size: 15px; text-decoration: none; }
-  .langs a:active { transform: translate(2px, 4px); box-shadow: none; }
-  .card { background: var(--card); border: 2.5px solid var(--ink); border-radius: 24px; box-shadow: 3px 6px 0 var(--ink); padding: 20px; }
-  .hero { background: var(--yellow); display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 20px 16px 20px 24px; }
-  .hero > div { min-width: 0; }
-  .hero img { width: 34%; max-width: 190px; height: auto; flex: none; }
-  h1 { font-size: clamp(25px, 6.4vw, 36px); line-height: 1.25; margin: 0 0 8px; text-wrap: balance; }
-  .date { margin: 0; font-size: 15px; line-height: 1.5; }
+  body { margin: 0; color: var(--ink); background: var(--paper); overflow-wrap: break-word;
+    font: 500 16px/1.7 "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 16px 16px 56px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 4px 16px; }
+  .brand { font-size: 24px; font-weight: 800; line-height: 1.2; }
+  .langs { display: flex; gap: 8px; }
+  .langs a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 16px; border-radius: 22px;
+    background: var(--tint); color: var(--primary); font-weight: 700; font-size: 14px; white-space: nowrap; text-decoration: none; }
+  .langs a:hover { background: #C3E6D2; }
+  .card { background: var(--card); border-radius: 24px; box-shadow: 0 4px 16px rgba(23, 54, 44, .06); padding: 20px; margin-top: 16px; }
+  .hero { position: relative; overflow: hidden; border-radius: 28px; background: #CBEAF5; padding: 24px 24px 136px; margin-top: 0; }
+  .hero > div { position: relative; }
+  .hero svg { position: absolute; left: 0; bottom: 0; width: 100%; height: 150px; }
+  h1 { font-size: clamp(26px, 7vw, 36px); font-weight: 800; line-height: 1.25; margin: 0 0 8px; text-wrap: balance; }
+  .date { margin: 0; font-size: 14px; line-height: 1.6; }
   .nb { white-space: nowrap; }
-  .intro { margin-top: 22px; }
-  section.card { position: relative; margin-top: 44px; padding-top: 34px; }
-  h2 { position: absolute; top: -22px; left: 16px; max-width: calc(100% - 32px); margin: 0; padding: 5px 16px; font-size: 18px; line-height: 1.5;
-    background: var(--yellow); border: 2.5px solid var(--ink); border-radius: 16px; box-shadow: 2px 4px 0 var(--ink); }
+  h2 { display: flex; align-items: center; gap: 12px; margin: 0 0 12px; font-size: 18px; font-weight: 700; line-height: 1.4; }
+  h2 svg { flex: none; width: 44px; height: 44px; padding: 10px; border-radius: 14px; background: var(--tint); color: var(--primary);
+    fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  h2 .butter { background: #FFE79E; color: #664700; } h2 .peach { background: #FFD6C2; color: #8A3412; }
+  h2 .sky { background: #CDE8F8; color: #1B5E80; } h2 .lilac { background: #E1D8FB; color: #553A9E; }
   p { margin: 0 0 12px; } .card > :last-child { margin-bottom: 0; }
+  strong { font-weight: 700; }
   ul { margin: 0; padding: 0; list-style: none; }
-  li { position: relative; padding-left: 24px; margin-bottom: 12px; } li:last-child { margin-bottom: 0; }
-  li::before { content: ""; position: absolute; left: 2px; top: 9px; width: 12px; height: 12px; border: 2px solid var(--ink); border-radius: 50%; background: #2FC59A; }
-  section a { color: var(--sky); font-weight: 700; text-underline-offset: 3px; }
-  a:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; border-radius: 8px; }
-  article + article { margin-top: 64px; }
+  li { position: relative; padding-left: 22px; margin-bottom: 12px; } li:last-child { margin-bottom: 0; }
+  li::before { content: ""; position: absolute; left: 2px; top: .6em; width: 8px; height: 8px; border-radius: 50%; background: var(--primary); }
+  section a { color: var(--primary); font-weight: 700; text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; border-radius: 8px; }
+  article { scroll-margin-top: 16px; }
+  article + article { margin-top: 56px; }
+  @media (max-width: 350px) { .langs a { padding: 0 12px; } }
+  @media (min-width: 640px) { main { padding: 24px 24px 72px; } .card { padding: 24px; } .hero { padding: 32px 32px 144px; } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
@@ -54,7 +61,7 @@
 <h1>Chính sách quyền riêng tư</h1>
 <p class="date">Ứng dụng: Sanyu (app.tuhoc.trunganh) · <span class="nb">Cập nhật: 28/12/2026</span></p>
 </div>
-<img src="dragon.webp" width="353" height="420" alt="">
+<svg viewBox="0 0 720 150" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><circle cx="640" cy="42" r="30" fill="#FFE07A"/><g fill="#fff" opacity=".9"><rect x="478" y="34" width="68" height="20" rx="10"/><circle cx="504" cy="34" r="15"/><circle cx="525" cy="39" r="11"/></g><path d="M0 88C144 52 288 66 418 84S648 66 720 50V150H0z" fill="#A9DDB9"/><path d="M0 122C180 96 360 110 504 102S662 90 720 98V150H0z" fill="#7CC998"/><path d="M560 112v25" stroke="#2E8B66" stroke-width="3.4" stroke-linecap="round"/><g fill="#FFFFFF"><circle cx="560" cy="105" r="5.8"/><circle cx="567" cy="110.6" r="5.8"/><circle cx="564.2" cy="119" r="5.8"/><circle cx="555.8" cy="119" r="5.8"/><circle cx="553" cy="110.6" r="5.8"/></g><circle cx="560" cy="112" r="4.2" fill="#FFE07A"/><path d="M520 121v25" stroke="#2E8B66" stroke-width="3.4" stroke-linecap="round"/><g fill="#FFC2AE"><circle cx="520" cy="114" r="5.8"/><circle cx="527" cy="119.6" r="5.8"/><circle cx="524.2" cy="128" r="5.8"/><circle cx="515.8" cy="128" r="5.8"/><circle cx="513" cy="119.6" r="5.8"/></g><circle cx="520" cy="121" r="4.2" fill="#FFE07A"/></svg>
 </div>
 <div class="intro card">
 <p>Sanyu là ứng dụng học tiếng Trung và tiếng Anh chạy trên điện thoại của bạn.
@@ -63,7 +70,7 @@ Dữ liệu chỉ rời khỏi máy trong các trường hợp nêu ở dưới:
 tải gói giọng đọc (chỉ thông tin về máy và phiên bản ứng dụng); hoặc khi Android sao lưu, nếu bạn bật tính năng đó.</p>
 </div>
 <section class="card">
-<h2>Dữ liệu ứng dụng lưu</h2>
+<h2><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="3"/><path d="M8.500 11V8a3.500 3.500 0 0 1 7 0v3"/></svg>Dữ liệu ứng dụng lưu</h2>
 <p>Tiến độ học (thẻ đã học, lịch ôn, điểm luyện viết) và các cài đặt của bạn được lưu trong bộ nhớ riêng
 của ứng dụng trên máy. Ứng dụng không gửi dữ liệu này đi, không dùng công cụ phân tích hay theo dõi nào.
 Chữ bạn gõ bằng bàn phím học từ chỉ được tra trên máy, không gửi đi đâu.</p>
@@ -73,7 +80,7 @@ cài lại hoặc đổi máy. Nhà phát triển không xem được bản sao 
 nếu có do bạn quản lý trong tài khoản Google của mình.</p>
 </section>
 <section class="card">
-<h2>Tải gói giọng đọc</h2>
+<h2><svg class="sky" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Tải gói giọng đọc</h2>
 <p>Để ứng dụng nhẹ hơn, phần lớn giọng đọc nằm trong gói tải riêng cho từng thứ tiếng, do Google Play lưu trữ và tải về máy.
 Khi có Wi-Fi, ứng dụng có thể tự tải gói của thứ tiếng bạn đang học. Khi dùng mạng di động, ứng dụng hỏi bạn trước, trừ khi
 bạn đã tắt "Chỉ tải khi có Wi-Fi". Bạn có thể dừng tải hoặc xoá gói trong Cài đặt, mục Gói giọng đọc. Tải xong thì nghe được
@@ -84,20 +91,20 @@ nội dung bạn nhập, và nhà phát triển không nhận dữ liệu này. 
 <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</p>
 </section>
 <section class="card">
-<h2>Báo lỗi / góp ý</h2>
+<h2><svg class="butter" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5c4-2 7 2 12 0v8.5c-5 2-8-2-12 0"/></svg>Báo lỗi / góp ý</h2>
 <p>Khi bạn bấm Gửi trong mục Báo lỗi / góp ý, ứng dụng gửi tới nhà phát triển (qua Google Biểu mẫu): loại vấn đề,
 nội dung bạn viết, thẻ đang xem nếu có, và nếu bạn để chọn "Kèm thông tin máy" thì thêm phiên bản ứng dụng, đời máy,
 phiên bản Android, màn đang mở và cỡ màn hình. Không kèm tên, tài khoản hay tiến độ học. Thông tin chỉ dùng để sửa lỗi
 và cải thiện ứng dụng. Muốn xoá góp ý đã gửi, hãy viết email cho chúng tôi.</p>
 </section>
 <section class="card">
-<h2>Nhận giọng nói</h2>
+<h2><svg class="peach" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg>Nhận giọng nói</h2>
 <p>Khi bạn tìm bằng giọng nói hoặc nhờ ứng dụng nghe chữ trong phần luyện nói, âm thanh được chuyển cho dịch vụ nhận giọng nói
 của máy (thường là của Google). Tuỳ máy, dịch vụ này có thể xử lý trên máy hoặc qua mạng theo chính sách của nhà cung cấp.
 Nhà phát triển không nhận được âm thanh này.</p>
 </section>
 <section class="card">
-<h2>Mua hàng trong ứng dụng</h2>
+<h2><svg class="lilac" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7.5L20 12.5 12.5 20 4 11.5zM8 8h.1"/></svg>Mua hàng trong ứng dụng</h2>
 <p>Bạn có thể mua một lần qua Google Play để mở khoá Trò chơi, mở khoá bàn phím học từ, hoặc gói gồm cả hai. Đây không phải
 gói thuê bao, không tự gia hạn.</p>
 <p>Việc thanh toán do Google Play xử lý; ứng dụng không thấy và không lưu thông tin thẻ hay tài khoản thanh toán của bạn.
@@ -109,7 +116,7 @@ mở lại. Thông tin giao dịch do Google giữ theo
 <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</p>
 </section>
 <section class="card">
-<h2>Quyền ứng dụng sử dụng</h2>
+<h2><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15.5" r="4"/><path d="M11 12.5L19.5 4M16 7.5l3 3M13.5 10l2 2"/></svg>Quyền ứng dụng sử dụng</h2>
 <ul>
   <li><strong>Micro</strong>: chỉ dùng khi bạn bấm ghi âm trong phần luyện nói (vẽ đường cao độ, chấm điểm, nghe lại)
     hoặc bấm micro để tìm bằng giọng nói. Xem mục Nhận giọng nói ở trên.</li>
@@ -123,15 +130,15 @@ mở lại. Thông tin giao dịch do Google giữ theo
 </ul>
 </section>
 <section class="card">
-<h2>Trẻ em</h2>
+<h2><svg class="peach" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="8" r="3.2"/><circle cx="16.5" cy="9.5" r="2.6"/><path d="M2.5 19.5c.5-4 3-5.5 6-5.5s5.5 1.5 6 5.5M16.5 15c2.8 0 4.5 1.2 5 4.5"/></svg>Trẻ em</h2>
 <p>Ứng dụng dành cho người từ 13 tuổi trở lên. Ứng dụng không chủ động thu thập dữ liệu cá nhân của trẻ em.</p>
 </section>
 <section class="card">
-<h2>Thay đổi chính sách</h2>
+<h2><svg class="butter" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="15" rx="3"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/></svg>Thay đổi chính sách</h2>
 <p>Nếu chính sách này thay đổi, phiên bản mới sẽ được đăng tại trang này cùng ngày cập nhật.</p>
 </section>
 <section class="card">
-<h2>Liên hệ</h2>
+<h2><svg class="sky" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="3"/><path d="M4.5 7.5L12 13l7.5-5.5"/></svg>Liên hệ</h2>
 <p>Mọi câu hỏi về quyền riêng tư, vui lòng gửi email tới
 <a href="mailto:tptin.dev@gmail.com">tptin.dev@gmail.com</a>.</p>
 </section>
@@ -142,7 +149,7 @@ mở lại. Thông tin giao dịch do Google giữ theo
 <h1>Privacy Policy</h1>
 <p class="date">App: Sanyu (app.tuhoc.trunganh) · <span class="nb">Updated: 2026-12-28</span></p>
 </div>
-<img src="dragon.webp" width="353" height="420" alt="">
+<svg viewBox="0 0 720 150" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><circle cx="640" cy="42" r="30" fill="#FFE07A"/><g fill="#fff" opacity=".9"><rect x="478" y="34" width="68" height="20" rx="10"/><circle cx="504" cy="34" r="15"/><circle cx="525" cy="39" r="11"/></g><path d="M0 88C144 52 288 66 418 84S648 66 720 50V150H0z" fill="#A9DDB9"/><path d="M0 122C180 96 360 110 504 102S662 90 720 98V150H0z" fill="#7CC998"/><path d="M560 112v25" stroke="#2E8B66" stroke-width="3.4" stroke-linecap="round"/><g fill="#FFFFFF"><circle cx="560" cy="105" r="5.8"/><circle cx="567" cy="110.6" r="5.8"/><circle cx="564.2" cy="119" r="5.8"/><circle cx="555.8" cy="119" r="5.8"/><circle cx="553" cy="110.6" r="5.8"/></g><circle cx="560" cy="112" r="4.2" fill="#FFE07A"/><path d="M520 121v25" stroke="#2E8B66" stroke-width="3.4" stroke-linecap="round"/><g fill="#FFC2AE"><circle cx="520" cy="114" r="5.8"/><circle cx="527" cy="119.6" r="5.8"/><circle cx="524.2" cy="128" r="5.8"/><circle cx="515.8" cy="128" r="5.8"/><circle cx="513" cy="119.6" r="5.8"/></g><circle cx="520" cy="121" r="4.2" fill="#FFE07A"/></svg>
 </div>
 <div class="intro card">
 <p>Sanyu is a Chinese and English learning app that runs on your phone.
@@ -151,7 +158,7 @@ Data leaves your phone only in the cases described below: when you send feedback
 downloads a voice pack (device information and app version only); or through Android backup if you have it turned on.</p>
 </div>
 <section class="card">
-<h2>Data the app stores</h2>
+<h2><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="3"/><path d="M8.500 11V8a3.500 3.500 0 0 1 7 0v3"/></svg>Data the app stores</h2>
 <p>Your learning progress (studied cards, review schedule, writing scores) and settings are stored in the
 app's private storage on your device; the app does not send them anywhere and has no analytics or tracking tools.
 What you type with the learning keyboard is only looked up on your phone.</p>
@@ -160,7 +167,7 @@ reinstall the app or change phones. The developer cannot see that copy.</p>
 <p>Uninstalling the app or clearing its data removes all of it from your phone. Any backup copy is managed in your Google account.</p>
 </section>
 <section class="card">
-<h2>Voice pack downloads</h2>
+<h2><svg class="sky" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Voice pack downloads</h2>
 <p>To keep the app small, most of the voice recordings come in a separate pack for each language, stored and delivered by Google Play.
 On Wi-Fi, the app may download the pack for the language you are learning automatically. On mobile data it asks you first, unless you
 have turned off "Download on Wi-Fi only". You can stop a download or delete a pack in Settings, under Voice packs. Once downloaded, the voices
@@ -171,20 +178,20 @@ include your learning progress or anything you enter, and the developer does not
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 </section>
 <section class="card">
-<h2>Problem reports and feedback</h2>
+<h2><svg class="butter" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5c4-2 7 2 12 0v8.5c-5 2-8-2-12 0"/></svg>Problem reports and feedback</h2>
 <p>When you tap Send in Report a problem / feedback, the app sends the developer (through Google Forms) the type of problem,
 the text you wrote, the card you were viewing if any and, if you leave "Include device info" on, the app version, phone model,
 Android version, current screen and screen size. No name, account or learning progress is included. It is used only to fix
 problems and improve the app. Email us to have a report deleted.</p>
 </section>
 <section class="card">
-<h2>Speech recognition</h2>
+<h2><svg class="peach" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg>Speech recognition</h2>
 <p>When you search by voice, or have the app recognise words in speaking practice, the audio is passed to your phone's speech
 recognition service (usually Google's). Depending on your phone it may be processed on the device or online under that
 provider's policy. The developer never receives this audio.</p>
 </section>
 <section class="card">
-<h2>In-app purchases</h2>
+<h2><svg class="lilac" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7.5L20 12.5 12.5 20 4 11.5zM8 8h.1"/></svg>In-app purchases</h2>
 <p>You can make a one-time purchase through Google Play to unlock Games, the learning keyboard, or a bundle of both. These are not
 subscriptions and never renew.</p>
 <p>Google Play handles the payment; the app never sees or stores your card or payment account details. Google Play tells the app
@@ -196,7 +203,7 @@ unlock them again. Google keeps the transaction under the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 </section>
 <section class="card">
-<h2>Permissions</h2>
+<h2><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15.5" r="4"/><path d="M11 12.5L19.5 4M16 7.5l3 3M13.5 10l2 2"/></svg>Permissions</h2>
 <ul>
   <li><strong>Microphone</strong>: used only when you tap record in speaking practice (pitch contour, score, playback)
     or tap the mic to search by voice. See Speech recognition above.</li>
@@ -210,15 +217,15 @@ unlock them again. Google keeps the transaction under the
 </ul>
 </section>
 <section class="card">
-<h2>Children</h2>
+<h2><svg class="peach" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="8" r="3.2"/><circle cx="16.5" cy="9.5" r="2.6"/><path d="M2.5 19.5c.5-4 3-5.5 6-5.5s5.5 1.5 6 5.5M16.5 15c2.8 0 4.5 1.2 5 4.5"/></svg>Children</h2>
 <p>The app is intended for people aged 13 and over. The app does not knowingly collect personal data from children.</p>
 </section>
 <section class="card">
-<h2>Changes</h2>
+<h2><svg class="butter" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="15" rx="3"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/></svg>Changes</h2>
 <p>Any change to this policy will be posted on this page with a new update date.</p>
 </section>
 <section class="card">
-<h2>Contact</h2>
+<h2><svg class="sky" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="3"/><path d="M4.5 7.5L12 13l7.5-5.5"/></svg>Contact</h2>
 <p>Questions about privacy: <a href="mailto:tptin.dev@gmail.com">tptin.dev@gmail.com</a>.</p>
 </section>
 </article>
